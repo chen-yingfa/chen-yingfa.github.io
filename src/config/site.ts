@@ -6,7 +6,7 @@ export const siteConfig = {
     { label: "Home", href: "/" },
     { label: "Blog", href: "/research_posts" },
     { label: "About Me", href: "/about" },
-    { label: "Search", href: "/search" },
+    { label: "Search", href: "/search", icon: "mingcute:search-line" },
   ],
   profile: {
     title: "Yingfa Chen - 陈英发",
